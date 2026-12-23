@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff2f7">
+<title>FPKxRAINNN — Custom Giveaway & Preorder</title>
+<style>
+:root{--pink:#f6bfd4;--pink2:#ffe3ee;--rose:#c96d93;--cream:#fff8ed;--ink:#6f5260;--white:#fff;--line:#f1d7e2;--shadow:0 12px 30px #d89ab51c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Trebuchet MS",system-ui,-apple-system,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+.topline{background:#f9d9e5;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:.08em;color:#87566b}
+header{position:sticky;top:0;z-index:20;background:#fffaf3eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{font-weight:900;letter-spacing:.04em;color:#bd668c;font-size:22px}.brand small{display:block;font-size:9px;letter-spacing:.19em;color:#a77b8d}
+.links{display:flex;gap:18px;align-items:center;font-size:13px}.links a:hover{color:#c35f8b}.pill{background:#d982a7;color:white;padding:10px 17px;border-radius:30px;font-weight:700;box-shadow:0 5px 12px #d982a733}
+.menu{display:none;border:0;background:var(--pink2);color:var(--rose);border-radius:12px;padding:9px 12px;font-size:20px}
+.hero{padding:56px 0 34px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.kicker{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-size:12px;color:#b66b8a}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:18px 0 14px;color:#b95f88;letter-spacing:-.04em}
+.lead{font-size:16px;line-height:1.9;max-width:510px;color:#8c6d7a}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border-radius:30px;font-weight:800;font-size:13px;border:1px solid #e8bfd0;background:#fff;cursor:pointer}.btn.primary{background:#d77fa3;color:white;border-color:#d77fa3}.hero-art{min-height:340px;border-radius:42% 42% 34% 34%;background:radial-gradient(circle at 50% 35%,#fff 0 15%,transparent 16%),linear-gradient(145deg,#ffe1ec,#fff1e3);position:relative;display:grid;place-items:center;border:8px solid #fff;box-shadow:var(--shadow)}
+.gift{font-size:112px;filter:drop-shadow(0 12px 10px #bd789333);transform:rotate(-7deg)}.sticker{position:absolute;background:#fff;border:1px solid var(--line);padding:10px 14px;border-radius:18px;box-shadow:var(--shadow);font-size:13px;font-weight:800;color:#b96b8c}.s1{top:14%;left:-3%;transform:rotate(-9deg)}.s2{right:-3%;top:25%;transform:rotate(8deg)}.s3{bottom:12%;left:8%;transform:rotate(5deg)}
+.spark{position:absolute;color:#e39ab7;font-size:25px;animation:float 3s ease-in-out infinite}.sp1{top:7%;right:17%}.sp2{bottom:9%;right:7%;animation-delay:1s}.sp3{top:44%;left:3%;animation-delay:.5s}@keyframes float{50%{transform:translateY(-10px) rotate(12deg)}}
+.section{padding:48px 0}.section-head{text-align:center;margin-bottom:24px}.eyebrow{font-size:11px;letter-spacing:.2em;color:#c17b98;font-weight:900}.section h2{margin:8px 0;color:#a95c7f;font-size:clamp(25px,4vw,36px)}.sub{font-size:13px;color:#987c88}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px 16px;box-shadow:var(--shadow);transition:.2s}.tile:hover{transform:translateY(-5px);border-color:#e6a9c2}.tile .ico{font-size:30px}.tile h3{margin:10px 0 5px;color:#ad6383;font-size:16px}.tile p{font-size:12px;line-height:1.7;color:#987c88;margin:0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px}.feature .tag{display:inline-block;background:#fff0f5;color:#bb6c8d;border-radius:20px;padding:6px 10px;font-size:10px;font-weight:800}.feature h3{color:#a95c7f;margin:13px 0 7px}.feature p{font-size:13px;line-height:1.8;color:#987c88}
+.notice{background:linear-gradient(120deg,#ffe5ef,#fff6e9);border:1px solid #f1d1df;border-radius:28px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}.notice h2{margin:5px 0;color:#ad6383}.notice p{font-size:13px;line-height:1.8;margin:0;color:#8c6d7a}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-card{background:white;border:1px solid var(--line);border-radius:22px;padding:22px}.contact-card h3{margin:0 0 7px;color:#ad6383}.contact-card p{font-size:13px;color:#987c88;line-height:1.7}.contact-card a{display:inline-block;margin-top:8px;color:#bd668c;font-weight:800;font-size:13px}
+footer{margin-top:30px;background:#f9e2eb;padding:30px 0;text-align:center;color:#9d6d82;font-size:12px;line-height:2}.footbrand{font-size:20px;font-weight:900;color:#b96488}
+@media(max-width:760px){.links{display:none;position:absolute;left:4%;right:4%;top:68px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.links.open{display:flex}.menu{display:block}.nav>.pill{display:none}.hero{padding-top:35px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:260px;max-width:440px;width:100%;margin:auto}.gift{font-size:85px}.quick{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr}.notice{align-items:flex-start;flex-direction:column}.contact-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topline">♡ CUSTOM GIVEAWAY • PREORDER FROM CHINA • MADE WITH LOVE ♡</div>
+<header><div class="wrap nav">
+<a class="brand" href="#home">FPKxRAINNN<small>YOUR LITTLE GIVEAWAY WORLD</small></a>
+<nav class="links" id="navlinks"><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#preorder">PREORDER</a><a href="#howto">HOW TO ORDER</a><a href="#contact">CONTACT</a></nav>
+<a class="pill" href="#tracking">TRACK ORDER ♡</a><button class="menu" aria-label="เปิดเมนู" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+<div><span class="kicker">✦ WELCOME TO FPKxRAINNN ✦</span>
+<h1>Little things,<br>big happiness! ♡</h1>
+<p class="lead">พื้นที่รวมของแจกและสินค้า made-to-order สำหรับทุกโมเมนต์พิเศษ สั่งทำจากจีนอย่างตั้งใจ แล้วส่งต่อความน่ารักถึงมือคุณ</p>
+<div class="actions"><a class="btn primary" href="#services">EXPLORE OUR WORLD ✧</a><a class="btn" href="#tracking">เช็กสถานะออเดอร์</a></div></div>
+<div class="hero-art"><span class="spark sp1">✦</span><span class="spark sp2">♡</span><span class="spark sp3">✧</span><div class="gift">🎀</div><div class="sticker s1">made with love ♡</div><div class="sticker s2">PREORDER OPEN!</div><div class="sticker s3">little happy things ✿</div></div>
+</div></section>
+<section class="section" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">FIND YOUR HAPPY PLACE</div><h2>What are you looking for? ♡</h2><div class="sub">เลือกบริการที่ต้องการได้เลย</div></div>
+<div class="quick">
+<a class="tile" href="https://fpkxrainnn.github.io/catalog/"><div class="ico">🛍️</div><h3>PRODUCT</h3><p>เลือกชมสินค้าและไอเดียของแจก</p></a>
+<a class="tile" href="#preorder"><div class="ico">🎀</div><h3>PREORDER</h3><p>ดูรอบเปิดรับและรายละเอียดการสั่งทำ</p></a>
+<a class="tile" href="#tracking"><div class="ico">📦</div><h3>TRACK ORDER</h3><p>ติดตามสถานะออเดอร์ของคุณ</p></a>
+<a class="tile" href="#contact"><div class="ico">💌</div><h3>CONTACT</h3><p>พูดคุยและสอบถามกับทางร้าน</p></a>
+</div></div></section>
+<section class="section" id="catalog"><div class="wrap"><div class="section-head"><div class="eyebrow">OUR LITTLE COLLECTION</div><h2>สินค้า & ไอเดียของแจก</h2><div class="sub">เลือกดูหมวดหมู่สินค้า แล้วไปยังแคตตาล็อกของร้าน</div></div>
+<div class="feature-grid">
+<div class="feature"><span class="tag">CUSTOM MADE</span><h3>อะคริลิก & พวงกุญแจ</h3><p>พวงกุญแจอะคริลิก ชาร์ม สแตนดี้ และของตกแต่งแบบสั่งทำ</p><a class="btn" href="#contact">สอบถามสินค้า ↗</a></div>
+<div class="feature"><span class="tag">PRINTING</span><h3>โฟโต้การ์ด & สติกเกอร์</h3><p>งานพิมพ์ ของสะสม และของแจกสำหรับอีเวนต์หรือแฟนโปรเจกต์</p><a class="btn" href="#contact">สอบถามสินค้า ↗</a></div>
+<div class="feature"><span class="tag">GIVEAWAY</span><h3>ของพรีเมียมอื่น ๆ</h3><p>รวมไอเดียของแจกและสินค้าสั่งทำตามแบบที่คุณต้องการ</p><a class="btn" href="#contact">สอบถามสินค้า ↗</a></div>
+</div></div></section>
+<section class="section" id="preorder"><div class="wrap"><div class="notice"><div><div class="eyebrow">PREORDER CORNER ✦</div><h2>รอบพรีออเดอร์ & ประกาศร้าน</h2><p>ติดตามรอบเปิดรับ วันปิดรอบ ข่าวสาร และประกาศสำคัญจาก FPKxRAINNN</p></div><a class="btn primary" href="#contact">สอบถามรอบล่าสุด ↗</a></div></div></section>
+<section class="section" id="tracking"><div class="wrap"><div class="section-head"><div class="eyebrow">YOUR ORDER JOURNEY</div><h2>Track your order ♡</h2><div class="sub">กดปุ่มด้านล่างเพื่อไปยังระบบตรวจสอบออเดอร์เดิมของร้าน</div></div>
+<div class="notice"><div><h2>Where is my parcel? 📦</h2><p>ระบบติดตามออเดอร์เดิมของคุณจะเชื่อมต่อจากปุ่มนี้<br>ขณะนี้รอใส่ URL ระบบเช็กออเดอร์จริง</p></div><a class="btn primary" href="https://fpkxrainnn.ksmbxll.com/" onclick="if(this.href.endsWith('https://fpkxrainnn.ksmbxll.com/')){event.preventDefault();alert('กรุณาใส่ลิงก์ระบบเช็กออเดอร์เดิมของร้านก่อนใช้งาน')}">OPEN TRACKING ↗</a></div>
+</div></section>
+<section class="section" id="howto"><div class="wrap"><div class="section-head"><div class="eyebrow">A LITTLE GUIDE</div><h2>How to order</h2><div class="sub">ขั้นตอนสั่งทำสินค้าแบบง่าย ๆ</div></div>
+<div class="feature-grid"><div class="feature"><span class="tag">STEP 01</span><h3>เลือกสินค้า</h3><p>เลือกประเภทสินค้าและดูรายละเอียดงานที่ต้องการ</p></div><div class="feature"><span class="tag">STEP 02</span><h3>ส่งแบบและยืนยัน</h3><p>แจ้งจำนวน แนบไฟล์ และสอบถามราคา/ระยะเวลาผลิตกับร้าน</p></div><div class="feature"><span class="tag">STEP 03</span><h3>ติดตามออเดอร์</h3><p>ตรวจสอบความคืบหน้าผ่านระบบติดตามออเดอร์ของร้าน</p></div></div></div></section>
+<section class="section" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">SAY HELLO</div><h2>Let's talk! 💌</h2><div class="sub">สอบถามสินค้า ขอใบเสนอราคา หรือพูดคุยกับเรา</div></div>
+<div class="contact-grid"><div class="contact-card"><h3>LINE Official</h3><p>พูดคุยและส่งรายละเอียดงานสั่งทำ</p><a href="https://lin.ee/QTm6W9f">เพิ่มเพื่อน LINE ↗</a></div><div class="contact-card"><h3>Social media</h3><p>ติดตามข่าวสารและผลงานล่าสุดของร้าน</p><a href="https://x.com/Fpkxrainnn">ไปยังช่องทางโซเชียล ↗</a></div></div></div></section>
+</main>
+<footer><div class="footbrand">FPKxRAINNN ♡</div>Custom Giveaway • Preorder from China<br>Made with love for your special moments ✧<br><small>© FPKxRAINNN — All rights reserved</small></footer>
+</body></html>
